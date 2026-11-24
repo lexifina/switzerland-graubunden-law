@@ -1,0 +1,79 @@
+{
+ "generated": "2026-11-24T12:09:10Z",
+ "latest": {
+  "lexwork-graubunden|switzerland/graubunden/acts": {
+   "attempt": 1,
+   "audit": null,
+   "census": {
+    "checked": 58,
+    "current": 400,
+    "gone": 0,
+    "held": 400,
+    "not_at_source": 16,
+    "out_of_scope": 1,
+    "pending": 18,
+    "repo": 400,
+    "source_in_scope": 418
+   },
+   "check_id": "ch-lexwork-graubunden-20261124T120703Z",
+   "commits": null,
+   "corpus": "switzerland/graubunden/acts",
+   "error": "RuntimeError: the kit's append gate: error: append-only: refusing to replace existing tag 425-185/1983-02-07",
+   "finished": "2026-11-24T12:09:08Z",
+   "flags": [],
+   "gap": 19,
+   "note": "www.gr-lex.gr.ch: index of 419 acts (419 in force); held 400; 18 in force and in scope not held yet, 1 out of scope (land-use plans, concessions, directives, forms: as the builder), 0 published only as PDF; 58 held acts compared with the collection this check (every one within 7 days); 18 candidate acts read",
+   "outcome": "failed",
+   "published": {
+    "added": [],
+    "changed": [],
+    "removed": []
+   },
+   "requests": 94,
+   "runner": "lawwatch switzerland (5f59fe7c67)",
+   "schema": "lexifina-check/1",
+   "seen": {
+    "added": [
+     "219.130",
+     "350.395",
+     "420.570",
+     "421.150",
+     "425.185",
+     "427.000",
+     "450.100",
+     "500.700",
+     "506.800",
+     "546.700",
+     "613.150",
+     "613.170",
+     "720.100",
+     "730.100",
+     "803.500",
+     "803.700",
+     "935.700",
+     "935.800"
+    ],
+    "changed": [],
+    "removed": []
+   },
+   "snapshot": "419 entries, 419 in force (www.gr-lex.gr.ch)",
+   "source": "lexwork-graubunden",
+   "started": "2026-11-24T12:07:03Z",
+   "unexplained": 0,
+   "update": {
+    "left_for_next_check": 0,
+    "letters_check_dropped": {},
+    "new": 2,
+    "nothing_new": 0,
+    "parts": [
+     "95-watch-20261124-000-new.json"
+    ],
+    "pdf_only": 16,
+    "re_read": 0,
+    "unreadable": 0
+   },
+   "verify": null
+  }
+ },
+ "schema": "lexifina-check/1"
+}
