@@ -1,8 +1,8 @@
 {
- "generated": "2026-11-24T12:09:10Z",
+ "generated": "2026-11-24T15:04:55Z",
  "latest": {
   "lexwork-graubunden|switzerland/graubunden/acts": {
-   "attempt": 1,
+   "attempt": 2,
    "audit": null,
    "census": {
     "checked": 58,
@@ -11,54 +11,38 @@
     "held": 400,
     "not_at_source": 16,
     "out_of_scope": 1,
-    "pending": 18,
+    "pending": 2,
     "repo": 400,
-    "source_in_scope": 418
+    "source_in_scope": 402
    },
-   "check_id": "ch-lexwork-graubunden-20261124T120703Z",
+   "check_id": "ch-lexwork-graubunden-20261124T144755Z",
    "commits": null,
    "corpus": "switzerland/graubunden/acts",
-   "error": "RuntimeError: the kit's append gate: error: append-only: refusing to replace existing tag 425-185/1983-02-07",
-   "finished": "2026-11-24T12:09:08Z",
+   "error": "RuntimeError: the kit's append gate: error: published head 4ee340e6b50305811a83123cb151d29c7cdd86ab timestamp 1795522151 exceeds capped documentation time 1795518000; wait or use a later docs-date; never rewrite it",
+   "finished": "2026-11-24T14:49:10Z",
    "flags": [],
-   "gap": 19,
-   "note": "www.gr-lex.gr.ch: index of 419 acts (419 in force); held 400; 18 in force and in scope not held yet, 1 out of scope (land-use plans, concessions, directives, forms: as the builder), 0 published only as PDF; 58 held acts compared with the collection this check (every one within 7 days); 18 candidate acts read",
+   "gap": 20,
+   "note": "www.gr-lex.gr.ch: index of 419 acts (419 in force); held 400; 2 in force and in scope not held yet, 1 out of scope (land-use plans, concessions, directives, forms: as the builder), 16 published only as PDF; 58 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
    "outcome": "failed",
    "published": {
     "added": [],
     "changed": [],
     "removed": []
    },
-   "requests": 94,
-   "runner": "lawwatch switzerland (5f59fe7c67)",
+   "requests": 63,
+   "runner": "lawwatch switzerland (08a05acd17)",
    "schema": "lexifina-check/1",
    "seen": {
     "added": [
-     "219.130",
-     "350.395",
-     "420.570",
-     "421.150",
      "425.185",
-     "427.000",
-     "450.100",
-     "500.700",
-     "506.800",
-     "546.700",
-     "613.150",
-     "613.170",
-     "720.100",
-     "730.100",
-     "803.500",
-     "803.700",
-     "935.700",
-     "935.800"
+     "500.700"
     ],
     "changed": [],
     "removed": []
    },
    "snapshot": "419 entries, 419 in force (www.gr-lex.gr.ch)",
    "source": "lexwork-graubunden",
-   "started": "2026-11-24T12:07:03Z",
+   "started": "2026-11-24T14:47:55Z",
    "unexplained": 0,
    "update": {
     "left_for_next_check": 0,
@@ -68,7 +52,7 @@
     "parts": [
      "95-watch-20261124-000-new.json"
     ],
-    "pdf_only": 16,
+    "pdf_only": 0,
     "re_read": 0,
     "unreadable": 0
    },
