@@ -1,11 +1,19 @@
 {
- "generated": "2026-11-24T15:04:55Z",
+ "generated": "2026-11-25T08:27:15Z",
  "latest": {
   "lexwork-graubunden|switzerland/graubunden/acts": {
-   "attempt": 2,
-   "audit": null,
+   "attempt": 1,
+   "audit": {
+    "examples": [],
+    "match_neither": 0,
+    "match_new": 5,
+    "match_old": 0,
+    "method": "the collection's PDF of the act's current version (its pdf_link, a second rendering of the same text), its words against the words of the version held here (97% or more found = agrees)",
+    "sampled": 5,
+    "unreadable": 0
+   },
    "census": {
-    "checked": 58,
+    "checked": 60,
     "current": 400,
     "gone": 0,
     "held": 400,
@@ -15,21 +23,33 @@
     "repo": 400,
     "source_in_scope": 402
    },
-   "check_id": "ch-lexwork-graubunden-20261124T144755Z",
-   "commits": null,
+   "check_id": "ch-lexwork-graubunden-20261125T065406Z",
+   "commits": {
+    "count": 3,
+    "from": "283b0b830d334ab43c4eab5122816a7d57eb0b16",
+    "to": "4b23406b6f7fc9d99b721bd05acd9ddaef02b558"
+   },
    "corpus": "switzerland/graubunden/acts",
-   "error": "RuntimeError: the kit's append gate: error: published head 4ee340e6b50305811a83123cb151d29c7cdd86ab timestamp 1795522151 exceeds capped documentation time 1795518000; wait or use a later docs-date; never rewrite it",
-   "finished": "2026-11-24T14:49:10Z",
-   "flags": [],
-   "gap": 20,
+   "error": null,
+   "finished": "2026-11-25T07:02:18Z",
+   "flags": [
+    {
+     "detail": "12 of 161 texts differ from the source",
+     "flag": "verify-differ"
+    }
+   ],
+   "gap": 19,
    "note": "www.gr-lex.gr.ch: index of 419 acts (419 in force); held 400; 2 in force and in scope not held yet, 1 out of scope (land-use plans, concessions, directives, forms: as the builder), 16 published only as PDF; 58 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
-   "outcome": "failed",
+   "outcome": "changed",
    "published": {
-    "added": [],
+    "added": [
+     "425.185",
+     "500.700"
+    ],
     "changed": [],
     "removed": []
    },
-   "requests": 63,
+   "requests": 459,
    "runner": "lawwatch switzerland (08a05acd17)",
    "schema": "lexifina-check/1",
    "seen": {
@@ -42,21 +62,52 @@
    },
    "snapshot": "419 entries, 419 in force (www.gr-lex.gr.ch)",
    "source": "lexwork-graubunden",
-   "started": "2026-11-24T14:47:55Z",
+   "started": "2026-11-25T06:54:06Z",
    "unexplained": 0,
    "update": {
+    "append": {
+     "commits": 2,
+     "corrections": null,
+     "extended_acts": [],
+     "new_acts": [
+      "425-185",
+      "500-700"
+     ]
+    },
     "left_for_next_check": 0,
     "letters_check_dropped": {},
     "new": 2,
     "nothing_new": 0,
     "parts": [
-     "95-watch-20261124-000-new.json"
+     "95-watch-20261125-000-new.json"
     ],
     "pdf_only": 0,
     "re_read": 0,
     "unreadable": 0
    },
-   "verify": null
+   "verify": {
+    "cycle_days": 7,
+    "examples": [
+     "425.080 (425-080-msbgv): 2024-08-01",
+     "425.130 (425-130-hmsv): 2023-08-01",
+     "425.150 (425-150-imsv): 2026-07-01",
+     "427.200 (427-200-ghf): 2016-01-01",
+     "427.210 (427-210-vh): 2018-01-01",
+     "430.400 (430-400-kbmv): 2015-03-01",
+     "432.010 (432-010-vozagsg): 2014-01-01",
+     "470.010 (470-010-sportforderungsverordnung): 2015-08-01"
+    ],
+    "held": 402,
+    "method": "each act compared this check (60 of 402: a seventh of the held acts, every one within 7 days, and the acts this check wrote) read again from www.gr-lex.gr.ch (the act document and each version by id); every version held here against the collection's XHTML of the same day, letters and digits (the builder's letters check, ch_cantons.letters_check, so how a parse splits the text into files does not count); and the corpus's newest version rendered by the builder (gitlaw_common) against the files at the tip of main. A difference is corrected by the next check's update when today's parse gives back the act's other held versions exactly; otherwise it is listed for a rebuild decision",
+    "not_compared": {
+     "60-verify-492-breadth.json": 8
+    },
+    "not_compared_why": "acts held from parts built by another route (not the collection's XHTML through the builder's parse), e.g. a verification pass or PDF annexes",
+    "ok": false,
+    "swept": 60,
+    "versions_checked": 161,
+    "versions_differ": 12
+   }
   }
  },
  "schema": "lexifina-check/1"
