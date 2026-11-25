@@ -6,18 +6,19 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Graubunden: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-11-24 14:49 UTC, Graubunden: Systematische Sammlung (www.gr-lex.gr.ch): 63 Adressen gelesen; 2 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 20 nicht veröffentlicht, davon 0 ohne Grund.
+**Letzte Prüfung:** 2026-11-25 07:02 UTC, Graubunden: Systematische Sammlung (www.gr-lex.gr.ch): 459 Adressen gelesen; 2 hinzugefügt, 0 geändert, 0 entfernt; Änderungen gefunden; 19 nicht veröffentlicht, davon 0 ohne Grund. Hinweise: `verify-differ`.
 
 ## Quellen
 
 | Quelle | Ordner | Wie oft | Letzte erfolgreiche Prüfung | Letztes Ergebnis | Stand |
 | --- | --- | --- | --- | --- | --- |
-| [Graubunden: Systematische Sammlung (www.gr-lex.gr.ch)](https://www.gr-lex.gr.ch/) | `<act>/` | täglich | — | die Prüfung ist fehlgeschlagen | beobachtet |
+| [Graubunden: Systematische Sammlung (www.gr-lex.gr.ch)](https://www.gr-lex.gr.ch/) | `<act>/` | täglich | 2026-11-25 07:02 UTC | Änderungen gefunden | beobachtet |
 
 ## Die letzten 30 Tage
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-11-25 06:54](checks/2026-11.md#ch-lexwork-graubunden-20261125t065406z) | lexwork-graubunden | 459 | 2 | 0 | 0 | 19 (0) | Änderungen gefunden `verify-differ` | [3](https://github.com/lexifina/switzerland-graubunden-law/compare/283b0b830d33...4b23406b6f7f) |
 | [2026-11-24 14:47](checks/2026-11.md#ch-lexwork-graubunden-20261124t144755z) | lexwork-graubunden | 63 | 2 | 0 | 0 | 20 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-11-24 12:07](checks/2026-11.md#ch-lexwork-graubunden-20261124t120703z) | lexwork-graubunden | 94 | 18 | 0 | 0 | 19 (0) | die Prüfung ist fehlgeschlagen | — |
 
