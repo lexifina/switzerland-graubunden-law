@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-26T07:18:35Z",
+ "generated": "2026-11-27T07:12:43Z",
  "latest": {
   "lexwork-graubunden|switzerland/graubunden/acts": {
    "attempt": 1,
@@ -13,7 +13,7 @@
     "unreadable": 0
    },
    "census": {
-    "checked": 70,
+    "checked": 74,
     "current": 402,
     "gone": 0,
     "held": 402,
@@ -23,26 +23,26 @@
     "repo": 402,
     "source_in_scope": 402
    },
-   "check_id": "ch-lexwork-graubunden-20261126T062252Z",
+   "check_id": "ch-lexwork-graubunden-20261127T061807Z",
    "commits": null,
    "corpus": "switzerland/graubunden/acts",
    "error": null,
-   "finished": "2026-11-26T06:30:37Z",
+   "finished": "2026-11-27T06:27:42Z",
    "flags": [
     {
-     "detail": "16 of 167 texts differ from the source",
+     "detail": "26 of 213 texts differ from the source",
      "flag": "verify-differ"
     }
    ],
-   "gap": 19,
-   "note": "www.gr-lex.gr.ch: index of 419 acts (419 in force); held 402; 0 in force and in scope not held yet, 1 out of scope (land-use plans, concessions, directives, forms: as the builder), 16 published only as PDF; 70 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
+   "gap": 20,
+   "note": "www.gr-lex.gr.ch: index of 419 acts (419 in force); held 402; 0 in force and in scope not held yet, 1 out of scope (land-use plans, concessions, directives, forms: as the builder), 16 published only as PDF; 74 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
    "outcome": "no-change",
    "published": {
     "added": [],
     "changed": [],
     "removed": []
    },
-   "requests": 443,
+   "requests": 465,
    "runner": "lawwatch switzerland (08a05acd17)",
    "schema": "lexifina-check/1",
    "seen": {
@@ -52,13 +52,13 @@
    },
    "snapshot": "419 entries, 419 in force (www.gr-lex.gr.ch)",
    "source": "lexwork-graubunden",
-   "started": "2026-11-26T06:22:52Z",
+   "started": "2026-11-27T06:18:07Z",
    "unexplained": 0,
    "update": {
     "left_for_next_check": 0,
     "letters_check_dropped": {},
     "new": 0,
-    "nothing_new": 11,
+    "nothing_new": 15,
     "parts": [],
     "pdf_only": 0,
     "re_read": 0,
@@ -67,25 +67,25 @@
    "verify": {
     "cycle_days": 7,
     "examples": [
-     "506.000 (506-000-krankenpflegegesetz-kpg): 2021-01-01",
-     "506.060 (506-060-verordnung-zum-krankenpflegegesetz-vozkpg): 2016-01-01, 2017-01-01, 2019-01-01",
-     "507.310 (507-310-gebvlc): 2014-01-01",
-     "546.250 (546-250-kantonales-unterstutzungsgesetz-ug): 2016-01-01",
-     "425.080 (425-080-msbgv): 2024-08-01",
-     "425.130 (425-130-hmsv): 2023-08-01",
-     "425.150 (425-150-imsv): 2026-07-01",
-     "427.200 (427-200-ghf): 2016-01-01"
+     "630.010 (630-010-vozbsg): 2026-01-01",
+     "710.100 (710-100-finanzhaushaltsgesetz-fhg): 2016-01-01",
+     "710.110 (710-110-fhv): 2016-01-01, 2019-12-31, 2020-09-01",
+     "710.150 (710-150): 2013-04-01",
+     "710.600 (710-600-landeslotterie-reglement-llr): 2012-12-01",
+     "720.000 (720-000): 2014-01-01, 2016-01-01, 2017-01-01, 2020-01-01",
+     "720.200 (720-200-gkstg): 2018-07-01",
+     "740.025 (740-025-jagdbetriebsvorschriften-jbv): 2020-08-01"
     ],
     "held": 402,
-    "method": "each act compared this check (70 of 402: a seventh of the held acts, every one within 7 days, and the acts this check wrote) read again from www.gr-lex.gr.ch (the act document and each version by id); every version held here against the collection's XHTML of the same day, letters and digits (the builder's letters check, ch_cantons.letters_check, so how a parse splits the text into files does not count); and the corpus's newest version rendered by the builder (gitlaw_common) against the files at the tip of main. A difference is corrected by the next check's update when today's parse gives back the act's other held versions exactly; otherwise it is listed for a rebuild decision",
+    "method": "each act compared this check (74 of 402: a seventh of the held acts, every one within 7 days, and the acts this check wrote) read again from www.gr-lex.gr.ch (the act document and each version by id); every version held here against the collection's XHTML of the same day, letters and digits (the builder's letters check, ch_cantons.letters_check, so how a parse splits the text into files does not count); and the corpus's newest version rendered by the builder (gitlaw_common) against the files at the tip of main. A difference is corrected by the next check's update when today's parse gives back the act's other held versions exactly; otherwise it is listed for a rebuild decision",
     "not_compared": {
-     "60-verify-492-breadth.json": 14
+     "60-verify-492-breadth.json": 17
     },
     "not_compared_why": "acts held from parts built by another route (not the collection's XHTML through the builder's parse), e.g. a verification pass or PDF annexes",
     "ok": false,
-    "swept": 70,
-    "versions_checked": 167,
-    "versions_differ": 16
+    "swept": 74,
+    "versions_checked": 213,
+    "versions_differ": 26
    }
   }
  },
