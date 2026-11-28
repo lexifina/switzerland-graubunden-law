@@ -6,18 +6,19 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Graubunden only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-11-27 06:27 UTC, Graubunden: systematic collection (www.gr-lex.gr.ch): 465 addresses read; 0 added, 0 changed, 0 removed; no change; 20 not published, 0 of them with no reason. Flags: `verify-differ`.
+**Last check:** 2026-11-28 06:18 UTC, Graubunden: systematic collection (www.gr-lex.gr.ch): 414 addresses read; 0 added, 0 changed, 0 removed; no change; 18 not published, 0 of them with no reason. Flags: `verify-differ`.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Graubunden: systematic collection (www.gr-lex.gr.ch)](https://www.gr-lex.gr.ch/) | `<act>/` | daily | 2026-11-27 06:27 UTC | no change | watched |
+| [Graubunden: systematic collection (www.gr-lex.gr.ch)](https://www.gr-lex.gr.ch/) | `<act>/` | daily | 2026-11-28 06:18 UTC | no change | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-11-28 06:11](checks/2026-11.md#ch-lexwork-graubunden-20261128t061122z) | lexwork-graubunden | 414 | 0 | 0 | 0 | 18 (0) | no change `verify-differ` | — |
 | [2026-11-27 06:18](checks/2026-11.md#ch-lexwork-graubunden-20261127t061807z) | lexwork-graubunden | 465 | 0 | 0 | 0 | 20 (0) | no change `verify-differ` | — |
 | [2026-11-26 06:22](checks/2026-11.md#ch-lexwork-graubunden-20261126t062252z) | lexwork-graubunden | 443 | 0 | 0 | 0 | 19 (0) | no change `verify-differ` | — |
 | [2026-11-25 06:54](checks/2026-11.md#ch-lexwork-graubunden-20261125t065406z) | lexwork-graubunden | 459 | 2 | 0 | 0 | 19 (0) | changes found `verify-differ` | [3](https://github.com/lexifina/switzerland-graubunden-law/compare/283b0b830d33...4b23406b6f7f) |
