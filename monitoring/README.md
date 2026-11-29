@@ -6,18 +6,19 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Graubunden: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-11-28 06:18 UTC, Graubunden: Systematische Sammlung (www.gr-lex.gr.ch): 414 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; keine Änderung; 18 nicht veröffentlicht, davon 0 ohne Grund. Hinweise: `verify-differ`.
+**Letzte Prüfung:** 2026-11-29 06:11 UTC, Graubunden: Systematische Sammlung (www.gr-lex.gr.ch): 361 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; keine Änderung; 18 nicht veröffentlicht, davon 0 ohne Grund. Hinweise: `verify-differ`.
 
 ## Quellen
 
 | Quelle | Ordner | Wie oft | Letzte erfolgreiche Prüfung | Letztes Ergebnis | Stand |
 | --- | --- | --- | --- | --- | --- |
-| [Graubunden: Systematische Sammlung (www.gr-lex.gr.ch)](https://www.gr-lex.gr.ch/) | `<act>/` | täglich | 2026-11-28 06:18 UTC | keine Änderung | beobachtet |
+| [Graubunden: Systematische Sammlung (www.gr-lex.gr.ch)](https://www.gr-lex.gr.ch/) | `<act>/` | täglich | 2026-11-29 06:11 UTC | keine Änderung | beobachtet |
 
 ## Die letzten 30 Tage
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-11-29 06:04](checks/2026-11.md#ch-lexwork-graubunden-20261129t060441z) | lexwork-graubunden | 361 | 0 | 0 | 0 | 18 (0) | keine Änderung `verify-differ` | — |
 | [2026-11-28 06:11](checks/2026-11.md#ch-lexwork-graubunden-20261128t061122z) | lexwork-graubunden | 414 | 0 | 0 | 0 | 18 (0) | keine Änderung `verify-differ` | — |
 | [2026-11-27 06:18](checks/2026-11.md#ch-lexwork-graubunden-20261127t061807z) | lexwork-graubunden | 465 | 0 | 0 | 0 | 20 (0) | keine Änderung `verify-differ` | — |
 | [2026-11-26 06:22](checks/2026-11.md#ch-lexwork-graubunden-20261126t062252z) | lexwork-graubunden | 443 | 0 | 0 | 0 | 19 (0) | keine Änderung `verify-differ` | — |
