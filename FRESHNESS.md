@@ -8,9 +8,9 @@ Wie global-law misst, wie aktuell jedes Land ist: [global-law FRESHNESS.md](http
 
 ### Graubunden: Systematische Sammlung (www.gr-lex.gr.ch) · `switzerland/graubunden/acts`
 
-- Die amtliche Quelle zuletzt gelesen und jede Vorschrift hier mit ihr abgeglichen: **2026-12-03 05:57 UTC**.
+- Die amtliche Quelle zuletzt gelesen und jede Vorschrift hier mit ihr abgeglichen: **2026-12-04 05:58 UTC**.
 - Vorschriften hier: 402; aktuell gegenüber der Quelle: 402; an der Quelle geändert seit der Fassung hier: 0; nicht mehr an der Quelle: 0.
-- In diesem Lesen mit der Quelle verglichen: 103 der 402 Vorschriften hier; die übrigen wurden in diesem Lesen nicht verglichen (siehe die Anmerkung der Prüfung).
-- Nicht veröffentlicht: 22 (hier vorhanden, an der Quelle nicht mehr: 16, tritt später in Kraft: 6); ohne Grund: 0.
+- In diesem Lesen mit der Quelle verglichen: 97 der 402 Vorschriften hier; die übrigen wurden in diesem Lesen nicht verglichen (siehe die Anmerkung der Prüfung).
+- Nicht veröffentlicht: 23 (hier vorhanden, an der Quelle nicht mehr: 16, tritt später in Kraft: 7); ohne Grund: 0.
 
 Im Einzelnen: [monitoring/](monitoring/README.md). Für Programme: [data/checks/latest.json](data/checks/latest.json).
