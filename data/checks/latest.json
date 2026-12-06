@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T06:23:13Z",
+ "generated": "2026-12-06T06:32:50Z",
  "latest": {
   "lexwork-graubunden|switzerland/graubunden/acts": {
    "attempt": 1,
@@ -13,7 +13,7 @@
     "unreadable": 0
    },
    "census": {
-    "checked": 99,
+    "checked": 104,
     "current": 402,
     "gone": 0,
     "held": 402,
@@ -23,26 +23,26 @@
     "repo": 402,
     "source_in_scope": 402
    },
-   "check_id": "ch-lexwork-graubunden-20261205T055316Z",
+   "check_id": "ch-lexwork-graubunden-20261206T060304Z",
    "commits": null,
    "corpus": "switzerland/graubunden/acts",
    "error": null,
-   "finished": "2026-12-05T05:56:06Z",
+   "finished": "2026-12-06T06:05:57Z",
    "flags": [
     {
-     "detail": "49 of 343 texts differ from the source",
+     "detail": "49 of 332 texts differ from the source",
      "flag": "verify-differ"
     }
    ],
    "gap": 21,
-   "note": "www.gr-lex.gr.ch: index of 419 acts (419 in force); held 402; 0 in force and in scope not held yet, 1 out of scope (land-use plans, concessions, directives, forms: as the builder), 16 published only as PDF; 99 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
+   "note": "www.gr-lex.gr.ch: index of 419 acts (419 in force); held 402; 0 in force and in scope not held yet, 1 out of scope (land-use plans, concessions, directives, forms: as the builder), 16 published only as PDF; 104 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
    "outcome": "no-change",
    "published": {
     "added": [],
     "changed": [],
     "removed": []
    },
-   "requests": 107,
+   "requests": 112,
    "runner": "lawwatch switzerland (08a05acd17)",
    "schema": "lexifina-check/1",
    "seen": {
@@ -52,7 +52,7 @@
    },
    "snapshot": "419 entries, 419 in force (www.gr-lex.gr.ch)",
    "source": "lexwork-graubunden",
-   "started": "2026-12-05T05:53:16Z",
+   "started": "2026-12-06T06:03:04Z",
    "unexplained": 0,
    "update": {
     "left_for_next_check": 0,
@@ -67,24 +67,24 @@
    "verify": {
     "cycle_days": 7,
     "examples": [
+     "932.100 (932-100-gwe-wirtschaftsentwicklungsgesetz): 2021-01-01",
+     "110.100 (110-100): 2016-01-01, 2017-01-01",
+     "150.100 (150-100-gpr): 2016-01-01, 2016-02-01, 2024-01-01, 2025-01-01",
      "800.110 (800-110-imv): 2009-01-01",
      "801.100 (801-100-krg): 2016-01-01",
      "801.110 (801-110-krvo): 2016-01-01",
      "807.100 (807-100-strg): 2016-01-01",
-     "820.110 (820-110-kusv): 2016-01-01",
-     "820.410 (820-410-bundner-klima-und-innovationsverordnung-bkiv): 2025-12-31",
-     "830.110 (830-110-verordnung-zum-gebaudeversicherungsgesetz-vozgebvg): 2021-01-01",
-     "870.110 (870-110-rvzegzsvg): 2023-01-01"
+     "820.110 (820-110-kusv): 2016-01-01"
     ],
     "held": 402,
-    "method": "each act compared this check (99 of 402: a seventh of the held acts, every one within 7 days, and the acts this check wrote) read again from www.gr-lex.gr.ch (the act document and each version by id); every version held here against the collection's XHTML of the same day, letters and digits (the builder's letters check, ch_cantons.letters_check, so how a parse splits the text into files does not count); and the corpus's newest version rendered by the builder (gitlaw_common) against the files at the tip of main. A difference is corrected by the next check's update when today's parse gives back the act's other held versions exactly; otherwise it is listed for a rebuild decision",
+    "method": "each act compared this check (104 of 402: a seventh of the held acts, every one within 7 days, and the acts this check wrote) read again from www.gr-lex.gr.ch (the act document and each version by id); every version held here against the collection's XHTML of the same day, letters and digits (the builder's letters check, ch_cantons.letters_check, so how a parse splits the text into files does not count); and the corpus's newest version rendered by the builder (gitlaw_common) against the files at the tip of main. A difference is corrected by the next check's update when today's parse gives back the act's other held versions exactly; otherwise it is listed for a rebuild decision",
     "not_compared": {
-     "60-verify-492-breadth.json": 12
+     "60-verify-492-breadth.json": 16
     },
     "not_compared_why": "acts held from parts built by another route (not the collection's XHTML through the builder's parse), e.g. a verification pass or PDF annexes",
     "ok": false,
-    "swept": 99,
-    "versions_checked": 343,
+    "swept": 104,
+    "versions_checked": 332,
     "versions_differ": 49
    }
   }
