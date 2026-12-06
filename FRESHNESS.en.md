@@ -8,9 +8,9 @@ How global-law measures how current every country is: [global-law FRESHNESS.md](
 
 ### Graubunden: systematic collection (www.gr-lex.gr.ch) · `switzerland/graubunden/acts`
 
-- The official source last read and every act held here checked against it: **2026-12-05 05:56 UTC**.
+- The official source last read and every act held here checked against it: **2026-12-06 06:05 UTC**.
 - Acts held here: 402; current at the source: 402; changed at the source since the version held here: 0; no longer at the source: 0.
-- Compared with the source in this read: 99 of the 402 acts held here; the others were not compared in this read (see the check's note).
+- Compared with the source in this read: 104 of the 402 acts held here; the others were not compared in this read (see the check's note).
 - Not published: 21 (held here, no longer at the source: 16, in force later: 5); with no reason: 0.
 
 In detail: [monitoring/](monitoring/README.en.md). For programs: [data/checks/latest.json](data/checks/latest.json).
