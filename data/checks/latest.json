@@ -1,48 +1,25 @@
 {
- "generated": "2026-12-10T00:54:31Z",
+ "generated": "2026-12-11T15:08:40Z",
  "latest": {
   "lexwork-graubunden|switzerland/graubunden/acts": {
-   "attempt": 1,
-   "audit": {
-    "examples": [],
-    "match_neither": 0,
-    "match_new": 5,
-    "match_old": 0,
-    "method": "the collection's PDF of the act's current version (its pdf_link, a second rendering of the same text), its words against the words of the version held here (97% or more found = agrees)",
-    "sampled": 5,
-    "unreadable": 0
-   },
-   "census": {
-    "checked": 103,
-    "current": 402,
-    "gone": 0,
-    "held": 402,
-    "not_at_source": 16,
-    "out_of_scope": 1,
-    "pending": 0,
-    "repo": 402,
-    "source_in_scope": 402
-   },
-   "check_id": "ch-lexwork-graubunden-20261210T002226Z",
+   "attempt": 8,
+   "audit": null,
+   "census": {},
+   "check_id": "ch-lexwork-graubunden-20261211T150634Z",
    "commits": null,
    "corpus": "switzerland/graubunden/acts",
-   "error": null,
-   "finished": "2026-12-10T00:25:31Z",
-   "flags": [
-    {
-     "detail": "49 of 338 texts differ from the source",
-     "flag": "verify-differ"
-    }
-   ],
-   "gap": 24,
-   "note": "www.gr-lex.gr.ch: index of 419 acts (419 in force); held 402; 0 in force and in scope not held yet, 1 out of scope (land-use plans, concessions, directives, forms: as the builder), 16 published only as PDF; 103 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
-   "outcome": "no-change",
+   "error": "RuntimeError: switzerland-graubunden-law: the builder's corpus.d could not be copied from the build machine",
+   "finished": "2026-12-11T15:06:36Z",
+   "flags": [],
+   "gap": 0,
+   "note": null,
+   "outcome": "failed",
    "published": {
     "added": [],
     "changed": [],
     "removed": []
    },
-   "requests": 113,
+   "requests": 0,
    "runner": "lawwatch switzerland (08a05acd17)",
    "schema": "lexifina-check/1",
    "seen": {
@@ -50,43 +27,11 @@
     "changed": [],
     "removed": []
    },
-   "snapshot": "419 entries, 419 in force (www.gr-lex.gr.ch)",
+   "snapshot": null,
    "source": "lexwork-graubunden",
-   "started": "2026-12-10T00:22:26Z",
+   "started": "2026-12-11T15:06:34Z",
    "unexplained": 0,
-   "update": {
-    "left_for_next_check": 0,
-    "letters_check_dropped": {},
-    "new": 0,
-    "nothing_new": 45,
-    "parts": [],
-    "pdf_only": 0,
-    "re_read": 0,
-    "unreadable": 0
-   },
-   "verify": {
-    "cycle_days": 7,
-    "examples": [
-     "506.000 (506-000-krankenpflegegesetz-kpg): 2021-01-01",
-     "506.060 (506-060-verordnung-zum-krankenpflegegesetz-vozkpg): 2016-01-01, 2017-01-01, 2019-01-01",
-     "507.310 (507-310-gebvlc): 2014-01-01",
-     "546.250 (546-250-kantonales-unterstutzungsgesetz-ug): 2016-01-01",
-     "425.080 (425-080-msbgv): 2024-08-01",
-     "425.130 (425-130-hmsv): 2023-08-01",
-     "425.150 (425-150-imsv): 2026-07-01",
-     "427.200 (427-200-ghf): 2016-01-01"
-    ],
-    "held": 402,
-    "method": "each act compared this check (103 of 402: a seventh of the held acts, every one within 7 days, and the acts this check wrote) read again from www.gr-lex.gr.ch (the act document and each version by id); every version held here against the collection's XHTML of the same day, letters and digits (the builder's letters check, ch_cantons.letters_check, so how a parse splits the text into files does not count); and the corpus's newest version rendered by the builder (gitlaw_common) against the files at the tip of main. A difference is corrected by the next check's update when today's parse gives back the act's other held versions exactly; otherwise it is listed for a rebuild decision",
-    "not_compared": {
-     "60-verify-492-breadth.json": 18
-    },
-    "not_compared_why": "acts held from parts built by another route (not the collection's XHTML through the builder's parse), e.g. a verification pass or PDF annexes",
-    "ok": false,
-    "swept": 103,
-    "versions_checked": 338,
-    "versions_differ": 49
-   }
+   "verify": null
   }
  },
  "schema": "lexifina-check/1"
