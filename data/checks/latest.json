@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-11T15:08:40Z",
+ "generated": "2026-12-12T15:08:33Z",
  "latest": {
   "lexwork-graubunden|switzerland/graubunden/acts": {
-   "attempt": 8,
+   "attempt": 9,
    "audit": null,
    "census": {},
-   "check_id": "ch-lexwork-graubunden-20261211T150634Z",
+   "check_id": "ch-lexwork-graubunden-20261212T150632Z",
    "commits": null,
    "corpus": "switzerland/graubunden/acts",
    "error": "RuntimeError: switzerland-graubunden-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-11T15:06:36Z",
+   "finished": "2026-12-12T15:06:33Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "lexwork-graubunden",
-   "started": "2026-12-11T15:06:34Z",
+   "started": "2026-12-12T15:06:32Z",
    "unexplained": 0,
    "verify": null
   }
