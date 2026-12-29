@@ -6,7 +6,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Graubunden only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-26 21:24 UTC, Graubunden: systematic collection (www.gr-lex.gr.ch): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-29 15:06 UTC, Graubunden: systematic collection (www.gr-lex.gr.ch): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -18,6 +18,14 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-29 15:06](checks/2026-12.md#ch-lexwork-graubunden-20261229t150647z) | lexwork-graubunden | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 14:07](checks/2026-12.md#ch-lexwork-graubunden-20261229t140702z) | lexwork-graubunden | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 13:07](checks/2026-12.md#ch-lexwork-graubunden-20261229t130700z) | lexwork-graubunden | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 12:07](checks/2026-12.md#ch-lexwork-graubunden-20261229t120757z) | lexwork-graubunden | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 11:07](checks/2026-12.md#ch-lexwork-graubunden-20261229t110701z) | lexwork-graubunden | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 10:06](checks/2026-12.md#ch-lexwork-graubunden-20261229t100657z) | lexwork-graubunden | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 08:08](checks/2026-12.md#ch-lexwork-graubunden-20261229t080830z) | lexwork-graubunden | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 05:20](checks/2026-12.md#ch-lexwork-graubunden-20261229t052032z) | lexwork-graubunden | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-26 21:24](checks/2026-12.md#ch-lexwork-graubunden-20261226t212449z) | lexwork-graubunden | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-23 08:09](checks/2026-12.md#ch-lexwork-graubunden-20261223t080928z) | lexwork-graubunden | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-23 05:20](checks/2026-12.md#ch-lexwork-graubunden-20261223t052006z) | lexwork-graubunden | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
@@ -122,9 +130,6 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 | [2026-12-02 05:59](checks/2026-12.md#ch-lexwork-graubunden-20261202t055958z) | lexwork-graubunden | 103 | 0 | 0 | 0 | 19 (0) | no change `verify-differ` | — |
 | [2026-12-01 06:18](checks/2026-12.md#ch-lexwork-graubunden-20261201t061815z) | lexwork-graubunden | 447 | 0 | 0 | 0 | 21 (0) | no change `verify-differ` | — |
 | [2026-11-30 06:16](checks/2026-11.md#ch-lexwork-graubunden-20261130t061604z) | lexwork-graubunden | 400 | 0 | 0 | 0 | 19 (0) | no change `verify-differ` | — |
-| [2026-11-29 06:04](checks/2026-11.md#ch-lexwork-graubunden-20261129t060441z) | lexwork-graubunden | 361 | 0 | 0 | 0 | 18 (0) | no change `verify-differ` | — |
-| [2026-11-28 06:11](checks/2026-11.md#ch-lexwork-graubunden-20261128t061122z) | lexwork-graubunden | 414 | 0 | 0 | 0 | 18 (0) | no change `verify-differ` | — |
-| [2026-11-27 06:18](checks/2026-11.md#ch-lexwork-graubunden-20261127t061807z) | lexwork-graubunden | 465 | 0 | 0 | 0 | 20 (0) | no change `verify-differ` | — |
 
 ## Check it yourself
 
